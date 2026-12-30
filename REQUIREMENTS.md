@@ -64,6 +64,8 @@ This is a learning project. It is not connected to a real scale, printer or ERP 
 - **PAL-10 [N]** For the night shift, the ID shall use the date on which the shift started.
 - **PAL-11 [N]** The system shall not ship a pallet that is open or has no valid label.
 - **PAL-12 [N]** The shift in the pallet ID shall depend on the time when the pallet is closed. The start time belongs to the new shift, for example 14:00 is S.
+- **PAL-13 [N]** Only one pallet shall be open at a time.
+- **PAL-14 [N]** A closed pallet shall not be closed again, and its ID shall never change.
 
 ## MOV: Moving boxes between pallets
 
@@ -95,7 +97,7 @@ This is a learning project. It is not connected to a real scale, printer or ERP 
 
 | Version | Requirements |
 |---|---|
-| 1 | BOX, PAL-01 to PAL-05, PAL-09, PAL-10, PAL-12, DAT |
+| 1 | BOX, PAL-01 to PAL-05, PAL-09, PAL-10, PAL-12 to PAL-14, DAT |
 | 2 | MOV, PAL-07, PAL-08 |
 | 3 | PCK, PAL-06, PAL-11 |
 
